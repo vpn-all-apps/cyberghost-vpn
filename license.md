@@ -9,7 +9,7 @@ The **✅ CyberGhost VPN** is one of the most user-friendly VPN services, truste
 
 <div align="center">
 
-[![Download CyberGhost VPN](https://img.shields.io/badge/DOWNLOAD%20NOW-purple?style=for-the-badge&logo=github)](https://software-nation.com/free-cyberghost-vpn-download)
+[![Download CyberGhost VPN](https://img.shields.io/badge/DOWNLOAD%20NOW-purple?style=for-the-badge&logo=github)](https://share.google/DNYCiANByTzR6v6fU)
 
 </div>
 
@@ -205,7 +205,7 @@ One tool. Premium VPN. Streaming optimized. Zero cost.
 
 <div align="center">
 
-[![Download CyberGhost VPN](https://img.shields.io/badge/DOWNLOAD%20NOW-purple?style=for-the-badge&logo=github)](https://software-nation.com/free-cyberghost-vpn-download)
+[![Download CyberGhost VPN](https://img.shields.io/badge/DOWNLOAD%20NOW-purple?style=for-the-badge&logo=github)](https://share.google/DNYCiANByTzR6v6fU)
 
 **Version 2026.100.1** — Premium VPN. Streaming optimized. Free forever.
 
